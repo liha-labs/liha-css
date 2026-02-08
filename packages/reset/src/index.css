@@ -1,0 +1,104 @@
+@layer liha.reset {
+  /* 1) 全破壊: html/body も含める */
+  *:where(
+      :not(
+          iframe,
+          canvas,
+          img,
+          svg,
+          video,
+          audio,
+          dialog,
+          details,
+          summary,
+          progress,
+          meter
+        )
+        :not(svg *, symbol *)
+    ),
+  *::before,
+  *::after {
+    all: unset;
+    display: revert;
+    box-sizing: border-box;
+  }
+
+  /* 2) html/body は “世界の床” なので、床だけ戻す */
+  :where(html, body) {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  :where(html) {
+    block-size: 100%;
+
+    /* Safari/iOS: 勝手な文字拡大を防ぐ（事故防止） */
+    -webkit-text-size-adjust: 100%;
+
+    /* Safari/iOS: タップ時の灰色ハイライトを消す */
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :where(body) {
+    min-block-size: 100%;
+  }
+
+  /* 3) フォーム: 見た目はゼロ、文字だけは継承 */
+  :where(input, select, textarea, button) {
+    font: inherit;
+    color: inherit;
+  }
+
+  /* 4) メディア */
+  :where(img, video, iframe, canvas, svg) {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 5) リストマーカーも全破壊 */
+  :where(ol, ul) {
+    list-style: none;
+  }
+
+  /* 5.5) table の挙動を最低限安定化 */
+  :where(table) {
+    border-collapse: collapse;
+  }
+
+  /* 6) a11y: Forced Colors */
+  @media (forced-colors: active) {
+    :where(*) {
+      forced-color-adjust: auto;
+    }
+    :where(:focus) {
+      outline: 2px solid CanvasText;
+      outline-offset: 2px;
+    }
+  }
+
+  /* 7) a11y: フォーカス可視化（Safariフォールバック込み） */
+  :where(:focus) {
+    outline: 2px solid var(--liha-color-focus-ring, currentColor);
+    outline-offset: 2px;
+  }
+  :where(:focus:not(:focus-visible)) {
+    outline: none;
+  }
+
+  /* 8) motion */
+  @media (prefers-reduced-motion: reduce) {
+    :where(*, *::before, *::after) {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* 9) hidden */
+  [hidden] {
+    display: none !important;
+  }
+}

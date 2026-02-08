@@ -1,0 +1,46 @@
+@layer liha.foundation {
+  html {
+    /* iOS/Safariの事故防止 */
+    -webkit-text-size-adjust: 100%;
+    -moz-tab-size: 4;
+    tab-size: 4;
+
+    /* 任意: ネイティブUIの色を tokens に寄せる（checkbox等） */
+    accent-color: var(--liha-color-primary-main);
+
+    /* 任意: UAにテーマの意図を伝える（今はlight固定でOK） */
+    color-scheme: light;
+  }
+
+  body {
+    font-family: var(--liha-font-body);
+    color: var(--liha-color-text-main);
+    background-color: var(--liha-color-bg-default);
+    line-height: 1.5;
+  }
+
+  /* リンクは tokens の semantic を参照（“リンクがリンク” になる最低限） */
+  a {
+    color: var(--liha-color-link);
+    text-decoration: inherit;
+  }
+  a:hover {
+    color: var(--liha-color-link-hover);
+  }
+
+  /* focus は tokens の focus-ring を使う（操作性の統一） */
+  :where(:focus-visible) {
+    outline: 2px solid var(--liha-color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  /* Voidでも最低限の可読性（コード/等幅） */
+  code,
+  pre {
+    font-family: var(--liha-font-code);
+  }
+
+  pre {
+    overflow: auto;
+  }
+}

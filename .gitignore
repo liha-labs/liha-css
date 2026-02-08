@@ -1,0 +1,60 @@
+# =========================
+# Node / pnpm
+# =========================
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# =========================
+# Env / secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.iml
+
+# =========================
+# Logs / cache
+# =========================
+logs/
+*.log
+.cache/
+.tmp/
+.temp/
+
+# =========================
+# Coverage / test
+# =========================
+coverage/
+.nyc_output/
+
+# =========================
+# Changesets (optional)
+# - 通常はコミットするので無視しない
+# =========================
+# .changeset/*.md

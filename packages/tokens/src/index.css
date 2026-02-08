@@ -1,0 +1,300 @@
+@layer liha.tokens {
+  :root {
+    /* Gray: テキスト、背景、ボーダー用 */
+    --liha-color-gray-0: #f8f9fa;
+    --liha-color-gray-1: #f1f3f5;
+    --liha-color-gray-2: #e9ecef;
+    --liha-color-gray-3: #dee2e6;
+    --liha-color-gray-4: #ced4da;
+    --liha-color-gray-5: #adb5bd;
+    --liha-color-gray-6: #868e96;
+    --liha-color-gray-7: #495057;
+    --liha-color-gray-8: #343a40;
+    --liha-color-gray-9: #212529;
+
+    /* Blue: プライマリーカラー、リンク、ブランドカラー用 */
+    --liha-color-blue-0: #e7f5ff;
+    --liha-color-blue-1: #d0ebff;
+    --liha-color-blue-2: #a5d8ff;
+    --liha-color-blue-3: #74c0fc;
+    --liha-color-blue-4: #4dabf7;
+    --liha-color-blue-5: #339af0;
+    --liha-color-blue-6: #228be6;
+    --liha-color-blue-7: #1c7ed6;
+    --liha-color-blue-8: #1971c2;
+    --liha-color-blue-9: #1864ab;
+
+    /* Red: エラー、削除、危険用 */
+    --liha-color-red-0: #fff5f5;
+    --liha-color-red-1: #ffe3e3;
+    --liha-color-red-2: #ffc9c9;
+    --liha-color-red-3: #ffa8a8;
+    --liha-color-red-4: #ff8787;
+    --liha-color-red-5: #ff6b6b;
+    --liha-color-red-6: #fa5252;
+    --liha-color-red-7: #f03e3e;
+    --liha-color-red-8: #e03131;
+    --liha-color-red-9: #c92a2a;
+
+    /* Green: 成功、完了、安全用 */
+    --liha-color-green-0: #ebfbee;
+    --liha-color-green-1: #d3f9d8;
+    --liha-color-green-2: #b2f2bb;
+    --liha-color-green-3: #8ce99a;
+    --liha-color-green-4: #69db7c;
+    --liha-color-green-5: #51cf66;
+    --liha-color-green-6: #40c057;
+    --liha-color-green-7: #37b24d;
+    --liha-color-green-8: #2f9e44;
+    --liha-color-green-9: #2b8a3e;
+
+    /* Yellow: 警告、注意用（視認性を考慮し少しオレンジ寄り） */
+    --liha-color-yellow-0: #fff9db;
+    --liha-color-yellow-1: #fff3bf;
+    --liha-color-yellow-2: #ffec99;
+    --liha-color-yellow-3: #ffe066;
+    --liha-color-yellow-4: #ffd43b;
+    --liha-color-yellow-5: #fcc419;
+    --liha-color-yellow-6: #fab005;
+    --liha-color-yellow-7: #f59f00;
+    --liha-color-yellow-8: #f08c00;
+    --liha-color-yellow-9: #e67700;
+
+    /* Orange: 視認性の高い警告、アクション、CTAボタン用 */
+    --liha-color-orange-0: #fff4e6;
+    --liha-color-orange-1: #ffe8cc;
+    --liha-color-orange-2: #ffd8a8;
+    --liha-color-orange-3: #ffc078;
+    --liha-color-orange-4: #ffa94d;
+    --liha-color-orange-5: #ff922b;
+    --liha-color-orange-6: #fd7e14;
+    --liha-color-orange-7: #f76707;
+    --liha-color-orange-8: #e8590c;
+    --liha-color-orange-9: #d9480f;
+
+    /* Purple: サブブランド、タグ、高級感、AI/Techイメージ用 */
+    --liha-color-purple-0: #f3f0ff;
+    --liha-color-purple-1: #e5dbff;
+    --liha-color-purple-2: #d0bfff;
+    --liha-color-purple-3: #b197fc;
+    --liha-color-purple-4: #9775fa;
+    --liha-color-purple-5: #845ef7;
+    --liha-color-purple-6: #7950f2;
+    --liha-color-purple-7: #7048e8;
+    --liha-color-purple-8: #6741d9;
+    --liha-color-purple-9: #5f3dc4;
+
+    /* Teal: 清潔感、情報（Info）、特定のアクション用 */
+    --liha-color-teal-0: #e6fcf5;
+    --liha-color-teal-1: #c3fae8;
+    --liha-color-teal-2: #96f2d7;
+    --liha-color-teal-3: #63e6be;
+    --liha-color-teal-4: #38d9a9;
+    --liha-color-teal-5: #20c997;
+    --liha-color-teal-6: #12b886;
+    --liha-color-teal-7: #0ca678;
+    --liha-color-teal-8: #099268;
+    --liha-color-teal-9: #087f5b;
+
+    /* Pink: アクセント、通知バッジ、いいね、強調用 */
+    --liha-color-pink-0: #fff0f6;
+    --liha-color-pink-1: #ffdeeb;
+    --liha-color-pink-2: #fcc2d7;
+    --liha-color-pink-3: #faa2c1;
+    --liha-color-pink-4: #f783ac;
+    --liha-color-pink-5: #f06595;
+    --liha-color-pink-6: #e64980;
+    --liha-color-pink-7: #d6336c;
+    --liha-color-pink-8: #c2255c;
+    --liha-color-pink-9: #a61e4d;
+
+    /* Absolute: 絶対的な白と黒（ユーティリティとして必須） */
+    --liha-color-white: #ffffff;
+    --liha-color-black: #000000;
+
+    /* =========================================
+     Base: 基本的な背景、文字、境界線
+     ========================================= */
+
+    /* Backgrounds: 階層構造を表現 */
+    --liha-color-bg-default: var(--liha-color-white); /* ページ全体の背景 */
+    --liha-color-bg-surface: var(
+      --liha-color-gray-0
+    ); /* カードやサイドバーの背景 */
+    --liha-color-bg-subtle: var(
+      --liha-color-gray-1
+    ); /* ホバー時や薄い区切り背景 */
+    /* 入力フォームの背景、テーブルのヘッダー、押された状態のボタンなど */
+    --liha-color-bg-muted: var(--liha-color-gray-2);
+    /* Text: 読みやすさと重要度 */ /* Level 1: タイトル、本文、強調したい箇所 */
+    /* #212529 (Gray 9) */
+    --liha-color-text-main: var(--liha-color-gray-9);
+
+    /* Level 2: Description、カードの本文、メタデータ */
+    /* #868e96 (Gray 6) - メインより一段階落とした、読みやすいグレー */
+    --liha-color-text-dimmed: var(--liha-color-gray-6);
+
+    /* Level 3: プレースホルダー、無効化、著作権表記など */
+    /* #ced4da (Gray 4) - 読む必要性が低い、装飾的な文字 */
+    --liha-color-text-muted: var(--liha-color-gray-4);
+    --liha-color-text-disabled: var(--liha-color-gray-4); /* 無効化された文字 */
+    --liha-color-text-inverse: var(--liha-color-white); /* 濃い背景の上の文字 */
+
+    /* Borders: 区切り線 */
+    --liha-color-border-default: var(--liha-color-gray-3); /* 一般的な枠線 */
+    --liha-color-border-subtle: var(--liha-color-gray-2); /* 薄い区切り線 */
+    --liha-color-border-strong: var(
+      --liha-color-gray-5
+    ); /* 入力フォームなど強調する枠線 */
+
+    /* =========================================
+     Brand / Primary: 主要アクション
+     ========================================= */
+
+    /* Main: ボタンや主要リンク */
+    --liha-color-primary-main: var(--liha-color-blue-6);
+    --liha-color-primary-hover: var(--liha-color-blue-7);
+    --liha-color-primary-active: var(--liha-color-blue-8);
+
+    /* Text on Primary: プライマリー背景上の文字色 */
+    --liha-color-primary-contrast: var(--liha-color-white);
+
+    /* Subtle: 薄い背景（タグや選択状態） */
+    --liha-color-primary-bg-subtle: var(--liha-color-blue-0);
+    --liha-color-primary-text-subtle: var(--liha-color-blue-9);
+
+    /* =========================================
+     Feedback: 状態を表す色
+     ========================================= */
+
+    /* Danger (Error): 削除、エラー */
+    --liha-color-danger-main: var(--liha-color-red-6);
+    --liha-color-danger-hover: var(--liha-color-red-7);
+    --liha-color-danger-bg-subtle: var(--liha-color-red-0);
+    --liha-color-danger-text: var(--liha-color-red-9); /* 薄い背景上の文字 */
+    --liha-color-danger-border: var(--liha-color-red-3); /* エラー入力枠など */
+
+    /* Success: 完了、承認 */
+    --liha-color-success-main: var(--liha-color-green-6);
+    --liha-color-success-bg-subtle: var(--liha-color-green-0);
+    --liha-color-success-text: var(--liha-color-green-9);
+
+    /* Warning: 注意（視認性重視でOrange推奨だがYellowも可） */
+    --liha-color-warning-main: var(
+      --liha-color-yellow-5
+    ); /* 背景色として使う場合 */
+    --liha-color-warning-bg-subtle: var(--liha-color-yellow-0);
+    --liha-color-warning-text: var(
+      --liha-color-yellow-9
+    ); /* 文字として使うなら濃く */
+    --liha-color-warning-border: var(--liha-color-yellow-4);
+
+    /* Info: 情報（TealまたはBlueを使用） */
+    --liha-color-info-main: var(--liha-color-teal-6);
+    --liha-color-info-bg-subtle: var(--liha-color-teal-0);
+    --liha-color-info-text: var(--liha-color-teal-9);
+
+    /* =========================================
+     Interactive: その他UI要素
+     ========================================= */
+
+    /* Focus Ring: アクセシビリティ用フォーカス枠 */
+    --liha-color-focus-ring: var(
+      --liha-color-blue-3
+    ); /* または opacity をかけた blue-5 */
+
+    /* Links: テキストリンク */
+    --liha-color-link: var(--liha-color-blue-7);
+    --liha-color-link-hover: var(--liha-color-blue-8);
+
+    /* =========================================
+     Primitives: フォントスタックの定義
+     ========================================= */
+
+    /* Sans-serif (ゴシック体): UI全般用
+     英数字はOS標準(San Francisco, Segoe UI等)、日本語はヒラギノ・Meiryoを優先 */
+    --liha-font-family-sans: system-ui, -apple-system, BlinkMacSystemFont,
+      'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN',
+      'Hiragino Sans', Meiryo, 'Meiryo UI', sans-serif;
+
+    /* Serif (明朝体): 長文、強調、高級感のある表現用 */
+    --liha-font-family-serif: Georgia, Cambria, 'Times New Roman', Times,
+      'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', serif;
+
+    /* Monospace (等幅): コード、ID、数表用 */
+    --liha-font-family-mono: SFMono-Regular, Menlo, Monaco, Consolas,
+      'Liberation Mono', 'Courier New', monospace;
+
+    /* =========================================
+      Semantics: 役割への割り当て
+      ========================================= */
+
+    /* Body: サイト全体の基本フォント */
+    --liha-font-body: var(--liha-font-family-sans);
+
+    /* Heading: 見出し用（必要ならSerifに変えるだけでサイト全体の印象が変わる） */
+    --liha-font-heading: var(--liha-font-family-sans);
+
+    /* Code: インラインコードやコードブロック */
+    --liha-font-code: var(--liha-font-family-mono);
+
+    /* Numeric: 数字専用（表などで数字をきれいに見せたい場合） */
+    /* ※必要に応じて "Inter" などのWebフォントを読み込んでここに割り当てるのが一般的 */
+    --liha-font-numeric: var(--liha-font-family-mono);
+
+    /* =========================================
+     Radius: 角丸
+     ========================================= */
+
+    --liha-radius-none: 0px; /* rounded-none */
+    --liha-radius-sm: 2px; /* rounded-sm */
+    --liha-radius-md: 6px; /* rounded-md */
+    --liha-radius-lg: 8px; /* rounded-lg */
+    --liha-radius-xl: 12px; /* rounded-xl */
+    --liha-radius-2xl: 16px; /* rounded-2xl */
+    --liha-radius-3xl: 24px; /* rounded-3xl */
+    --liha-radius-full: 9999px; /* rounded-full */
+
+    /* 役割（semantic） */
+    --liha-radius-control: var(--liha-radius-lg);
+    --liha-radius-surface: var(--liha-radius-xl);
+    --liha-radius-modal: var(--liha-radius-2xl);
+    --liha-radius-pill: var(--liha-radius-full);
+
+    /* =========================================
+     Shadow
+     ========================================= */
+
+    --liha-shadow-none: none; /* shadow-none */
+
+    --liha-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+
+    --liha-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+      0 2px 4px -2px rgba(0, 0, 0, 0.1); /* shadow-md */
+
+    --liha-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+      0 4px 6px -4px rgba(0, 0, 0, 0.1); /* shadow-lg */
+
+    --liha-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+      0 8px 10px -6px rgba(0, 0, 0, 0.1); /* shadow-xl */
+
+    --liha-shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* shadow-2xl */
+
+    /* 役割（semantic） */
+    --liha-shadow-surface: var(--liha-shadow-md);
+    --liha-shadow-popover: var(--liha-shadow-lg);
+    --liha-shadow-modal: var(--liha-shadow-2xl);
+
+    /* =========================================
+        Z-index: 重なり順（段階が分かれば勝ち）
+        ========================================= */
+
+    --liha-z-base: 0; /* 通常レイヤー */
+    --liha-z-sticky: 100; /* sticky headerなど */
+    --liha-z-dropdown: 1000; /* select, menu */
+    --liha-z-popover: 1100; /* tooltip, popover */
+    --liha-z-modal: 1200; /* modal */
+    --liha-z-toast: 1300; /* notifications/toast */
+    --liha-z-overlay: 1400; /* 全画面ローディング等（最上位） */
+  }
+}

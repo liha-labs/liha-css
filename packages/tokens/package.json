@@ -1,0 +1,28 @@
+{
+  "name": "@liha-css/tokens",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./dist/index.css"
+  },
+  "style": "./dist/index.css",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node ../../scripts/build-css.mjs src/index.css dist/index.css",
+    "lint": "lightningcss src/index.css -o /dev/null"
+  },
+  "devDependencies": {
+    "lightningcss": "^1.31.1"
+  }
+}
